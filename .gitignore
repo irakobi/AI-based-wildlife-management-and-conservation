@@ -1,0 +1,23 @@
+```gitignore
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+*.csv
+*.parquet
+*.pkl
+
+# Models
+*.pt
+*.pth
+checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
