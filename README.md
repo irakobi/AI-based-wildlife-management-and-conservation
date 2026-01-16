@@ -26,6 +26,7 @@ Data are sourced from the **Movebank Data Repository**, spanning multiple specie
 **Important:**  
 Raw data are **not included** in this repository due to licensing and size constraints.  
 Instead, the notebook references data stored externally (e.g., Google Drive).
+But you can find the data used "[here.](https://drive.google.com/drive/folders/1ZUqXntfPmSaElauNvFtWl55x1WRo1bPV?usp=sharing)"
 
 Species used include:
 - Elephant
